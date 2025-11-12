@@ -10,7 +10,7 @@ body{
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  height: 100vh; 
   background-image: url(/images/pattern-background-mobile.svg);
   background-repeat: no-repeat;
   background-position: top;
@@ -67,7 +67,7 @@ body{
   display: flex;
   flex-direction: row;
   background-color: hsl(228, 71%, 96%);
-  border-radius: 10px;
+  border-radius: 10px; 
   justify-content: center;
   align-items: center;
   gap: 16px;
